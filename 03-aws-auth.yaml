@@ -1,7 +1,7 @@
 apiVersion: v1
 data:
   mapRoles: |
-    - rolearn: arn:aws:iam::160885265516:role/eksctl-roboshop-dev-nodegroup-robo-NodeInstanceRole-oFatz5oYJLU8
+    - rolearn: arn:aws:iam::160885265516:role/eksctl-roboshop-dev-nodegroup-robo-NodeInstanceRole-SbfgbYSSoQvc
       groups:
       - system:bootstrappers
       - system:nodes
@@ -11,10 +11,21 @@ data:
       - roboshop-trainee
       userarn: arn:aws:iam::160885265516:user/suresh
       username: suresh
+    - groups:
+      - roboshop-admin
+      userarn: arn:aws:iam::160885265516:user/ramesh
+      username: ramesh
+    - groups:
+      - roboshop-trainee
+      userarn: arn:aws:iam::160885265516:user/john
+      username: john
+    - groups:
+      - roboshop-trainee
+      userarn: arn:aws:iam::160885265516:user/rahim
+      username: rahim
 kind: ConfigMap
 metadata:
-  creationTimestamp: "2025-12-10T01:58:58Z"
+  creationTimestamp: "2025-12-11T01:49:27Z"
   name: aws-auth
   namespace: kube-system
-  resourceVersion: "1030"
-  uid: b95561a4-6a68-414c-92f1-8c7d0783cf6a
+  uid: 33956aae-bab6-40e4-af5b-8e3b202d922e
